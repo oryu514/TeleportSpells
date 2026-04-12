@@ -11,7 +11,7 @@ public class ModTags {
 
 	public static class Blocks {
 		
-//		public static final TagKey<Block> INK = tag("ink");
+//		public static final TagKey<Block> samplekey = tag("sampleName");
 //		
 //		private static TagKey<Block> tag(String name){
 //			return BlockTags.create(new ResourceLocation(TeleportSpellsMod.MOD_ID,name));

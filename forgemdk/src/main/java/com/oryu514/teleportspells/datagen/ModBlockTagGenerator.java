@@ -21,7 +21,7 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
 
 	@Override
 	protected void addTags(Provider provider) {
-		
+		this.tag(null);
 		
 	}
 
