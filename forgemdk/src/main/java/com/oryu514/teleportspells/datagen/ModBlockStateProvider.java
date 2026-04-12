@@ -6,6 +6,7 @@ import com.oryu514.teleportspells.main.TeleportSpellsMod;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.level.block.Block;
 import net.minecraftforge.client.model.generators.BlockStateProvider;
+import net.minecraftforge.client.model.generators.ModelFile;
 import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraftforge.registries.RegistryObject;
 
@@ -18,7 +19,8 @@ public class ModBlockStateProvider  extends BlockStateProvider{
 
 	@Override
 	protected void registerStatesAndModels() {
-		blockWithItem(ModBlocks.BLOCK_TELEPORTPOINT);
+		this.simpleBlock(ModBlocks.BLOCK_TELEPORTPOINT.get(),
+				new ModelFile.UncheckedModelFile(modLoc("block/"+ModBlocks.BLOCK_TELEPORTPOINT.getId())));
 	}
 
 	private void blockWithItem(RegistryObject<Block> blockRegistryObject) {

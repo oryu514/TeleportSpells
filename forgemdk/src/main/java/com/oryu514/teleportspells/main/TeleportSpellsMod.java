@@ -23,5 +23,7 @@ public class TeleportSpellsMod {
 		MinecraftForge.EVENT_BUS.register(this);
 	
 		new ModRegister(modEventBus);
+		
+		
 	}
 }

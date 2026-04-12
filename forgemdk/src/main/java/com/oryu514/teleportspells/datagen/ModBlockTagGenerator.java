@@ -4,10 +4,13 @@ import java.util.concurrent.CompletableFuture;
 
 import org.jetbrains.annotations.Nullable;
 
+import com.oryu514.teleportspells.blocks.ModBlocks;
 import com.oryu514.teleportspells.main.TeleportSpellsMod;
 
 import net.minecraft.core.HolderLookup.Provider;
 import net.minecraft.data.PackOutput;
+import net.minecraft.tags.BlockTags;
+import net.minecraftforge.common.Tags;
 import net.minecraftforge.common.data.BlockTagsProvider;
 import net.minecraftforge.common.data.ExistingFileHelper;
 
@@ -21,7 +24,18 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
 
 	@Override
 	protected void addTags(Provider provider) {
-		this.tag(null);
+		
+		
+		this.tag(BlockTags.MINEABLE_WITH_PICKAXE)
+		.add(ModBlocks.BLOCK_TELEPORTPOINT.get());
+		
+		
+		
+		this.tag(BlockTags.NEEDS_DIAMOND_TOOL);
+		this.tag(BlockTags.NEEDS_IRON_TOOL);
+		this.tag(BlockTags.NEEDS_STONE_TOOL);
+		this.tag(Tags.Blocks.NEEDS_NETHERITE_TOOL);
+		this.tag(Tags.Blocks.NEEDS_GOLD_TOOL);
 		
 	}
 
