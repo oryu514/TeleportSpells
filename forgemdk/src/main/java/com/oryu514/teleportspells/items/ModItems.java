@@ -12,8 +12,8 @@ public class ModItems{
 
 	public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, TeleportSpellsMod.MOD_ID);
 	
-	public static final RegistryObject<Item> ITEM_TELEPORTSLPELL_SCROLL = 
-			ITEMS.register("teleportspellscroll",()-> new Item(ModItemStatus.STATUS_ITEM_TELEPORTSPELL_SCROLL()));
+	public static final RegistryObject<Item> ITEM_TELEPORTSLPELLSCROLL = 
+			ITEMS.register("item_teleportspellscroll",()-> new Item(ModItemStatus.STATUS_ITEM_TELEPORTSPELL_SCROLL()));
 	
 	
 	

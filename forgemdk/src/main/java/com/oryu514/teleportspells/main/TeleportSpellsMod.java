@@ -19,11 +19,10 @@ public class TeleportSpellsMod {
 	public TeleportSpellsMod() {
 		IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
 		
-		LOGGER.info("runs teleportspells Success");
+//		LOGGER.info("runs teleportspells Success");
 		MinecraftForge.EVENT_BUS.register(this);
 	
 		new ModRegister(modEventBus);
-		
 		
 	}
 }

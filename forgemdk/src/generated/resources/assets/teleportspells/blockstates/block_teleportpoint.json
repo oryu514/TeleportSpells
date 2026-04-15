@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "teleportspells:block/block_teleportpoint"
+    }
+  }
+}

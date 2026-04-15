@@ -20,14 +20,15 @@ public class ModItemModelProvider extends ItemModelProvider {
 
 	@Override
 	protected void registerModels() {
-		this.basicItem(ModItems.ITEM_TELEPORTSLPELL_SCROLL.get());
+		simpleItem(ModItems.ITEM_TELEPORTSLPELLSCROLL);
 		
 	}
-
+	
 	private ItemModelBuilder simpleItem(RegistryObject<Item> item) {
-		return withExistingParent(item.getId().getPath(),
-				new ResourceLocation("item/generated")).texture("layer0", 
-				new ResourceLocation(TeleportSpellsMod.MOD_ID,"item/"+ item.getId().getPath()));
-		
-	}
+		 return withExistingParent(item.getId().getPath(),
+				new ResourceLocation("item/generated")).texture("layer0",
+				new ResourceLocation(TeleportSpellsMod.MOD_ID,"item/" + item.getId().getPath()));
+	 }
+	
+	
 }

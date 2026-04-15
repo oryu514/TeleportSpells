@@ -16,16 +16,16 @@ public class ModBlockLootTables extends BlockLootSubProvider{
 		
 	}
 
-	@Override
-	protected void generate() {
-		this.dropSelf(ModBlocks.BLOCK_TELEPORTPOINT.get());
-	}
-
-	
 	
 	@Override
 	protected Iterable<Block> getKnownBlocks() {
 		
 		return ModBlocks.BLOCKS.getEntries().stream().map(RegistryObject::get)::iterator;
+	}
+
+	@Override
+	protected void generate() {
+		this.dropSelf(ModBlocks.BLOCK_TELEPORTPOINT.get());
+//		this.dropSelf(ModBlocks.BLOCK_TEST_OBJECT.get());
 	}
 }

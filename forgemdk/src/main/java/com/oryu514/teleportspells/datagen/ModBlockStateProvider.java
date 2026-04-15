@@ -19,11 +19,16 @@ public class ModBlockStateProvider  extends BlockStateProvider{
 
 	@Override
 	protected void registerStatesAndModels() {
-		this.simpleBlock(ModBlocks.BLOCK_TELEPORTPOINT.get(),
-				new ModelFile.UncheckedModelFile(modLoc("block/"+ModBlocks.BLOCK_TELEPORTPOINT.getId())));
+//		blockWithItem(ModBlocks.BLOCK_TEST_OBJECT);
+		simpleBlock(ModBlocks.BLOCK_TELEPORTPOINT.get(),
+				new ModelFile.UncheckedModelFile(modLoc("block/block_teleportpoint")));
+		
 	}
 
 	private void blockWithItem(RegistryObject<Block> blockRegistryObject) {
 		simpleBlockWithItem(blockRegistryObject.get(), cubeAll(blockRegistryObject.get()));
 	}
+	
+	
+	
 }

@@ -7,7 +7,7 @@ import org.jetbrains.annotations.Nullable;
 import com.oryu514.teleportspells.blocks.ModBlocks;
 import com.oryu514.teleportspells.main.TeleportSpellsMod;
 
-import net.minecraft.core.HolderLookup.Provider;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
 import net.minecraftforge.common.Tags;
@@ -16,18 +16,20 @@ import net.minecraftforge.common.data.ExistingFileHelper;
 
 public class ModBlockTagGenerator extends BlockTagsProvider {
 
-	public ModBlockTagGenerator(PackOutput output, CompletableFuture<Provider> lookupProvider,
+	public ModBlockTagGenerator(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider,
 			@Nullable ExistingFileHelper existingFileHelper) {
 		super(output, lookupProvider, TeleportSpellsMod.MOD_ID, existingFileHelper);
 		
 	}
 
 	@Override
-	protected void addTags(Provider provider) {
+	protected void addTags(HolderLookup.Provider  provider) {
 		
 		
 		this.tag(BlockTags.MINEABLE_WITH_PICKAXE)
-		.add(ModBlocks.BLOCK_TELEPORTPOINT.get());
+		.add(ModBlocks.BLOCK_TELEPORTPOINT.get()
+//				ModBlocks.BLOCK_TEST_OBJECT.get()
+				);
 		
 		
 		
