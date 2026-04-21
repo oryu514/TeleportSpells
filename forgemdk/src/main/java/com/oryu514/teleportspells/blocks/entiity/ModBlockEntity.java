@@ -14,10 +14,10 @@ public class ModBlockEntity {
 			DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, TeleportSpellsMod.MOD_ID);
 	
 	
-	public static final RegistryObject<BlockEntityType<EntityBlockTeleportpoint>> ENTITYBLOCK_TELEPORTPOINT
-		=BLOCK_ENTITY_TYPES.register("entityblock_teleportpoint",
-				()->BlockEntityType.Builder.of(EntityBlockTeleportpoint::new,
-						ModBlocks.BLOCK_TELEPORTPOINT).build(null));
+	public static final RegistryObject<BlockEntityType<EntityBlockTeleportpoint>> ENTITYBLOCK_TELEPORTPOINT= 
+			BLOCK_ENTITY_TYPES.register("entityblock_teleportpoint",
+				()-> BlockEntityType.Builder.of(EntityBlockTeleportpoint::new,
+						ModBlocks.BLOCK_TELEPORTPOINT.get()).build(null));
 	
 	
 }

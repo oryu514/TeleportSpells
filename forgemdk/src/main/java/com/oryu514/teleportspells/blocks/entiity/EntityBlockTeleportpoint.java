@@ -5,6 +5,7 @@ import org.jetbrains.annotations.Nullable;
 
 import com.oryu514.teleportspells.items.ModItems;
 import com.oryu514.teleportspells.main.TeleportSpellsMod;
+import com.oryu514.teleportspells.screen.TeleportpointMenu;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -40,7 +41,7 @@ public class EntityBlockTeleportpoint extends BlockEntity implements MenuProvide
 	
 	private final ContainerData data ;
 	private int progress = 0;
-	private int maxprogress = 11;
+	private int maxprogress = 100;
 	
 	@Override
 	public <T> @NotNull LazyOptional<T> getCapability(@NotNull Capability<T> cap, @Nullable Direction side) {
@@ -113,7 +114,7 @@ public class EntityBlockTeleportpoint extends BlockEntity implements MenuProvide
 	@Override
 	public AbstractContainerMenu createMenu(int ID, Inventory inventory, Player player) {
 		
-		return null;
+		return new TeleportpointMenu(ID, inventory, this, this.data);
 	}
 
 	@Override
