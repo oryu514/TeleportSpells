@@ -23,7 +23,7 @@ public class TeleportpointMenu extends AbstractContainerMenu{
 	private final Level world;
 	private final ContainerData data;
 	
-	protected TeleportpointMenu(int id,Inventory inventory,FriendlyByteBuf extraData) {
+	public TeleportpointMenu(int id,Inventory inventory,FriendlyByteBuf extraData) {
 		this(id,inventory,inventory.player.level().getBlockEntity(extraData.readBlockPos()),new SimpleContainerData(3));
 		
 	}
@@ -36,7 +36,7 @@ public class TeleportpointMenu extends AbstractContainerMenu{
 		this.data = data;
 		
 		addPlayerInventory(inventory);
-		addPlayerHHotbar(inventory);
+		addPlayerHotbar(inventory);
 		
 		this.blockEntity.getCapability(ForgeCapabilities.ITEM_HANDLER).ifPresent(IItemHandler -> {
 			this.addSlot(new SlotItemHandler(IItemHandler, 0, 51, 15));
@@ -116,14 +116,14 @@ public class TeleportpointMenu extends AbstractContainerMenu{
 	}
 
 	private void addPlayerInventory(Inventory playerInventory) {
-		for(int i =0; i< 3; ++i) {
-			for(int l = 0; l< 9;++i) {
-				this.addSlot(new Slot(playerInventory, l + i*9 + 9, 8 + l * 18 , 84 + i *18));
+		for(int i = 0; i< 3; ++i) {
+			for(int l = 0; l < 9;++l) {
+				this.addSlot(new Slot(playerInventory, l + i * 9 + 9, 8 + l * 18 , 84 + i * 18));
 			}
 		}
 	}
 	
-	private void addPlayerHHotbar(Inventory playerInventory) {
+	private void addPlayerHotbar(Inventory playerInventory) {
 		for(int i = 0; i < 9; ++i) {
 			this.addSlot(new Slot(playerInventory, i,8 + i * 18, 142));
 		}
