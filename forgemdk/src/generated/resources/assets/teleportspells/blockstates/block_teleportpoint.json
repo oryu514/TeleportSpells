@@ -1,7 +1,20 @@
 {
   "variants": {
-    "": {
-      "model": "teleportspells:block/block_teleportpoint"
-    }
+	"facing=north": {
+ 		"model": "teleportspells:block/block_teleportpoint",
+  		"y":180
+	},
+		"facing=south":{
+			"model":"teleportspells:block/block_teleportpoint",
+			"y":0
+	},
+		"facing=east":{
+			"model":"teleportspells:block/block_teleportpoint",
+			"y":270
+	},
+		"facing=west":{
+			"model":"teleportspells:block/block_teleportpoint",
+			"y":90
+	}
   }
 }

@@ -3,6 +3,7 @@ package com.oryu514.teleportspells.blocks.entiity;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
+import com.oryu514.teleportspells.blocks.custom.BlockTeleportPoint;
 import com.oryu514.teleportspells.items.ModItems;
 import com.oryu514.teleportspells.main.TeleportSpellsMod;
 import com.oryu514.teleportspells.screen.TeleportpointMenu;
@@ -32,6 +33,7 @@ import net.minecraftforge.items.ItemStackHandler;
 public class EntityBlockTeleportpoint extends BlockEntity implements MenuProvider{
 
 	private final ItemStackHandler itemHandler = new ItemStackHandler(3) ;
+	Direction facing = getBlockState().getValue(BlockTeleportPoint.FACING);
 	
 	private static final int SCROLL_SLOT = 0;
 	private static final int INK_SLOT = 1;
@@ -49,8 +51,8 @@ public class EntityBlockTeleportpoint extends BlockEntity implements MenuProvide
 			return lazyItemhandler.cast();
 		}
 		return super.getCapability(cap, side);
+		
 	}
-	
 	@Override
 	public void onLoad() {
 		

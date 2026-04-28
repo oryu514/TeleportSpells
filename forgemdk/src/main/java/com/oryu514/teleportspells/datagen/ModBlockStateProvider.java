@@ -20,7 +20,7 @@ public class ModBlockStateProvider  extends BlockStateProvider{
 	@Override
 	protected void registerStatesAndModels() {
 //		blockWithItem(ModBlocks.BLOCK_TEST_OBJECT);
-		simpleBlock(ModBlocks.BLOCK_TELEPORTPOINT.get(),
+		simpleBlockWithItem(ModBlocks.BLOCK_TELEPORTPOINT.get(),
 				new ModelFile.UncheckedModelFile(modLoc("block/block_teleportpoint")));
 		
 	}

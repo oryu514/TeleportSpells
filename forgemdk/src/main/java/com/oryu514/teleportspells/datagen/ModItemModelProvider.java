@@ -22,6 +22,7 @@ public class ModItemModelProvider extends ItemModelProvider {
 	protected void registerModels() {
 		simpleItem(ModItems.ITEM_TELEPORTSLPELLSCROLL);
 		
+		
 	}
 	
 	private ItemModelBuilder simpleItem(RegistryObject<Item> item) {
